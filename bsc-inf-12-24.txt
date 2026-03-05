@@ -1,1 +1,5 @@
-bsc-inf-12-24
+* commit 85b6c8e6d2ddf358f4b25f485b4104e146b2f8c3
+  Author: bsc-inf-12-24 <bsc-inf-12-24@unima.ac.mw>
+  Date:   Fri Mar 6 01:09:13 2026 +0200
+  
+      Initial commit: add homepage HTML structure
